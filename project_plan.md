@@ -44,5 +44,5 @@ Bambi/PyMC NUTS, 4 chains × 1000 warmup × 1000 draws,  target_accept 0.95 for 
 - M2: fit, fix divergences, site-level PPC
 - M3 (treatment × SOD type)
 - LOO comparison, practical measures, risk difference/NNT
-- Prior sensitivity incl. skeptical/enthusiastic priors; TA check-in
+- Prior sensitivity include skeptical/enthusiastic priors
 - Write report, figure polish
